@@ -14,3 +14,26 @@ F:\OurEduProjects\OurEdu_My Work\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.RazorT
 F:\OurEduProjects\OurEdu_My Work\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.csproj.CopyComplete
 F:\OurEduProjects\OurEdu_My Work\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.dll
 F:\OurEduProjects\OurEdu_My Work\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.pdb
+D:\Account-Management-for-School\OE.Repo\bin\Debug\netstandard2.0\OE.Data.StaticWebAssets.xml
+D:\Account-Management-for-School\OE.Repo\bin\Debug\netstandard2.0\OE.Repo.StaticWebAssets.xml
+D:\Account-Management-for-School\OE.Repo\bin\Debug\netstandard2.0\OE.Repo.deps.json
+D:\Account-Management-for-School\OE.Repo\bin\Debug\netstandard2.0\OE.Repo.dll
+D:\Account-Management-for-School\OE.Repo\bin\Debug\netstandard2.0\OE.Repo.pdb
+D:\Account-Management-for-School\OE.Repo\bin\Debug\netstandard2.0\OE.Data.dll
+D:\Account-Management-for-School\OE.Repo\bin\Debug\netstandard2.0\OE.Data.pdb
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.csproj.AssemblyReference.cache
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.AssemblyInfoInputs.cache
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.AssemblyInfo.cs
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.csproj.CoreCompileInputs.cache
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.sourcelink.json
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.RazorTargetAssemblyInfo.cache
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\staticwebassets\OE.Repo.StaticWebAssets.Manifest.cache
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\staticwebassets\OE.Repo.StaticWebAssets.Pack.cache
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\staticwebassets\msbuild.OE.Repo.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\staticwebassets\msbuild.build.OE.Repo.props
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\staticwebassets\msbuild.buildMultiTargeting.OE.Repo.props
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\staticwebassets\msbuild.buildTransitive.OE.Repo.props
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.csproj.Up2Date
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.dll
+D:\Account-Management-for-School\OE.Repo\obj\Debug\netstandard2.0\OE.Repo.pdb

@@ -11,3 +11,22 @@ F:\OurEduProjects\OurEdu_My Work\OE.Data\obj\Debug\netstandard2.0\OE.Data.RazorT
 F:\OurEduProjects\OurEdu_My Work\OE.Data\obj\Debug\netstandard2.0\OE.Data.dll
 F:\OurEduProjects\OurEdu_My Work\OE.Data\obj\Debug\netstandard2.0\OE.Data.pdb
 F:\OurEduProjects\OurEdu_My Work\OE.Data\obj\Debug\netstandard2.0\OE.Data.csprojAssemblyReference.cache
+D:\Account-Management-for-School\OE.Data\bin\Debug\netstandard2.0\OE.Data.StaticWebAssets.xml
+D:\Account-Management-for-School\OE.Data\bin\Debug\netstandard2.0\OE.Data.deps.json
+D:\Account-Management-for-School\OE.Data\bin\Debug\netstandard2.0\OE.Data.dll
+D:\Account-Management-for-School\OE.Data\bin\Debug\netstandard2.0\OE.Data.pdb
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.csproj.AssemblyReference.cache
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.AssemblyInfoInputs.cache
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.AssemblyInfo.cs
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.csproj.CoreCompileInputs.cache
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.sourcelink.json
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.RazorTargetAssemblyInfo.cache
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\staticwebassets\OE.Data.StaticWebAssets.Manifest.cache
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\staticwebassets\OE.Data.StaticWebAssets.Pack.cache
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\staticwebassets\msbuild.OE.Data.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\staticwebassets\msbuild.build.OE.Data.props
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\staticwebassets\msbuild.buildMultiTargeting.OE.Data.props
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\staticwebassets\msbuild.buildTransitive.OE.Data.props
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.dll
+D:\Account-Management-for-School\OE.Data\obj\Debug\netstandard2.0\OE.Data.pdb

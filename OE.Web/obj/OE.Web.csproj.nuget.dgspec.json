@@ -1,27 +1,34 @@
 {
   "format": 1,
   "restore": {
-    "F:\\OurEduProjects\\OurEdu_My Work\\OE.Web\\OE.Web.csproj": {}
+    "D:\\Account-Management-for-School\\OE.Web\\OE.Web.csproj": {}
   },
   "projects": {
-    "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj": {
+    "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj",
+        "projectUniqueName": "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj",
         "projectName": "OE.Data",
-        "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj",
-        "packagesPath": "C:\\Users\\raddu\\.nuget\\packages\\",
-        "outputPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\obj\\",
+        "projectPath": "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Account-Management-for-School\\OE.Data\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
         "configFilePaths": [
-          "C:\\Users\\raddu\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "netstandard2.0"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -34,6 +41,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -79,40 +91,48 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.202\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "F:\\OurEduProjects\\OurEdu_My Work\\OE.Repo\\OE.Repo.csproj": {
+    "D:\\Account-Management-for-School\\OE.Repo\\OE.Repo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Repo\\OE.Repo.csproj",
+        "projectUniqueName": "D:\\Account-Management-for-School\\OE.Repo\\OE.Repo.csproj",
         "projectName": "OE.Repo",
-        "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Repo\\OE.Repo.csproj",
-        "packagesPath": "C:\\Users\\raddu\\.nuget\\packages\\",
-        "outputPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Repo\\obj\\",
+        "projectPath": "D:\\Account-Management-for-School\\OE.Repo\\OE.Repo.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Account-Management-for-School\\OE.Repo\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
         "configFilePaths": [
-          "C:\\Users\\raddu\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "netstandard2.0"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "netstandard2.0": {
             "targetAlias": "netstandard2.0",
             "projectReferences": {
-              "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj": {
-                "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj"
+              "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj": {
+                "projectPath": "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj"
               }
             }
           }
@@ -121,6 +141,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -166,43 +191,51 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.202\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "F:\\OurEduProjects\\OurEdu_My Work\\OE.Service\\OE.Service.csproj": {
+    "D:\\Account-Management-for-School\\OE.Service\\OE.Service.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Service\\OE.Service.csproj",
+        "projectUniqueName": "D:\\Account-Management-for-School\\OE.Service\\OE.Service.csproj",
         "projectName": "OE.Service",
-        "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Service\\OE.Service.csproj",
-        "packagesPath": "C:\\Users\\raddu\\.nuget\\packages\\",
-        "outputPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Service\\obj\\",
+        "projectPath": "D:\\Account-Management-for-School\\OE.Service\\OE.Service.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Account-Management-for-School\\OE.Service\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
         "configFilePaths": [
-          "C:\\Users\\raddu\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "netstandard2.0"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "netstandard2.0": {
             "targetAlias": "netstandard2.0",
             "projectReferences": {
-              "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj": {
-                "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj"
+              "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj": {
+                "projectPath": "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj"
               },
-              "F:\\OurEduProjects\\OurEdu_My Work\\OE.Repo\\OE.Repo.csproj": {
-                "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Repo\\OE.Repo.csproj"
+              "D:\\Account-Management-for-School\\OE.Repo\\OE.Repo.csproj": {
+                "projectPath": "D:\\Account-Management-for-School\\OE.Repo\\OE.Repo.csproj"
               }
             }
           }
@@ -211,6 +244,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -268,46 +306,54 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.202\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "F:\\OurEduProjects\\OurEdu_My Work\\OE.Web\\OE.Web.csproj": {
+    "D:\\Account-Management-for-School\\OE.Web\\OE.Web.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Web\\OE.Web.csproj",
+        "projectUniqueName": "D:\\Account-Management-for-School\\OE.Web\\OE.Web.csproj",
         "projectName": "OE.Web",
-        "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Web\\OE.Web.csproj",
-        "packagesPath": "C:\\Users\\raddu\\.nuget\\packages\\",
-        "outputPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Web\\obj\\",
+        "projectPath": "D:\\Account-Management-for-School\\OE.Web\\OE.Web.csproj",
+        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
+        "outputPath": "D:\\Account-Management-for-School\\OE.Web\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
         "configFilePaths": [
-          "C:\\Users\\raddu\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
         ],
         "originalTargetFrameworks": [
           "netcoreapp3.1"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "netcoreapp3.1": {
             "targetAlias": "netcoreapp3.1",
             "projectReferences": {
-              "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj": {
-                "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Data\\OE.Data.csproj"
+              "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj": {
+                "projectPath": "D:\\Account-Management-for-School\\OE.Data\\OE.Data.csproj"
               },
-              "F:\\OurEduProjects\\OurEdu_My Work\\OE.Repo\\OE.Repo.csproj": {
-                "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Repo\\OE.Repo.csproj"
+              "D:\\Account-Management-for-School\\OE.Repo\\OE.Repo.csproj": {
+                "projectPath": "D:\\Account-Management-for-School\\OE.Repo\\OE.Repo.csproj"
               },
-              "F:\\OurEduProjects\\OurEdu_My Work\\OE.Service\\OE.Service.csproj": {
-                "projectPath": "F:\\OurEduProjects\\OurEdu_My Work\\OE.Service\\OE.Service.csproj"
+              "D:\\Account-Management-for-School\\OE.Service\\OE.Service.csproj": {
+                "projectPath": "D:\\Account-Management-for-School\\OE.Service\\OE.Service.csproj"
               }
             }
           }
@@ -316,6 +362,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -363,7 +414,8 @@
             "net47",
             "net471",
             "net472",
-            "net48"
+            "net48",
+            "net481"
           ],
           "assetTargetFallback": true,
           "warn": true,
@@ -375,7 +427,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.202\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403\\RuntimeIdentifierGraph.json"
         }
       }
     }

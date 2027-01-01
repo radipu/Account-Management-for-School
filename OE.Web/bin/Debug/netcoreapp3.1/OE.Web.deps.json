@@ -1773,11 +1773,7 @@
           "System.Runtime": "4.3.0"
         }
       },
-      "System.ComponentModel.Annotations/4.7.0": {
-        "compile": {
-          "ref/netstandard2.1/System.ComponentModel.Annotations.dll": {}
-        }
-      },
+      "System.ComponentModel.Annotations/4.7.0": {},
       "System.ComponentModel.Primitives/4.3.0": {
         "dependencies": {
           "System.ComponentModel": "4.3.0",
@@ -2626,7 +2622,10 @@
           "Microsoft.EntityFrameworkCore.SqlServer.Design": "1.1.6"
         },
         "runtime": {
-          "OE.Data.dll": {}
+          "OE.Data.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         },
         "compile": {
           "OE.Data.dll": {}
@@ -2642,7 +2641,10 @@
           "OE.Data": "1.0.0"
         },
         "runtime": {
-          "OE.Repo.dll": {}
+          "OE.Repo.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         },
         "compile": {
           "OE.Repo.dll": {}
@@ -2662,7 +2664,10 @@
           "System.Drawing.Common": "4.7.0"
         },
         "runtime": {
-          "OE.Service.dll": {}
+          "OE.Service.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         },
         "compile": {
           "OE.Service.dll": {}
